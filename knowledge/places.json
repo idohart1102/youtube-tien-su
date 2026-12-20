@@ -404,6 +404,294 @@
    "label": "Côn Minh, Vân Nam, Trung Quốc",
    "loai": "diem",
    "nguon": "Wikipedia Kunming (infobox tọa độ): 25°02′N 102°43′E"
+  },
+  "Na Dương": {
+   "lon": 106.977,
+   "lat": 21.703,
+   "nuoc": "Việt Nam",
+   "iso": "704",
+   "label": "Mỏ than Na Dương, Lạng Sơn",
+   "loai": "diem",
+   "nguon": "Böhme et al. 2010 (fosfarbase.org 2010_Bohme_etal_Vietnam.pdf): mỏ Na Dương N21°42.2 E106°58.6"
+  },
+  "Bàu Sấu": {
+   "lon": 107.367,
+   "lat": 11.467,
+   "nuoc": "Việt Nam",
+   "iso": "704",
+   "label": "Bàu Sấu, Cát Tiên",
+   "loai": "diem",
+   "nguon": "Ramsar RIS 1499 Bau Sau Wetlands: 11°28'N 107°22'E"
+  },
+  "Krabi": {
+   "lon": 98.92,
+   "lat": 8.07,
+   "nuoc": "Thái Lan",
+   "iso": "764",
+   "label": "Krabi, Thái Lan",
+   "loai": "diem",
+   "nguon": "Wikipedia Krabi (thành phố): 8°04′N 98°55′E; bồn Krabi gần đúng"
+  },
+  "Mậu Danh": {
+   "lon": 110.92,
+   "lat": 21.66,
+   "nuoc": "Trung Quốc",
+   "iso": "156",
+   "label": "Mậu Danh, Trung Quốc",
+   "loai": "diem",
+   "nguon": "Wikipedia Maoming: 21°40′N 110°55′E; bồn Mậu Danh gần đúng"
+  },
+  "Messel": {
+   "lon": 8.756,
+   "lat": 49.918,
+   "nuoc": "Đức",
+   "iso": "276",
+   "label": "Hố Messel, Đức",
+   "loai": "diem",
+   "nguon": "Wikipedia Messel pit (infobox): 49°55′03″N 8°45′24″E"
+  },
+  "Vicenza": {
+   "lon": 11.46,
+   "lat": 45.56,
+   "nuoc": "Ý",
+   "iso": "380",
+   "label": "Vicenza, Ý",
+   "loai": "diem",
+   "nguon": "Böhme et al. 2013 Zitteliana A53 hình 30: Monteviale (Vicenza, Ý); Wikipedia Monteviale 45°33′N 11°28′E"
+  },
+  "Khe Sanh": {
+   "lon": 106.73,
+   "lat": 16.62,
+   "nuoc": "Việt Nam",
+   "iso": "704",
+   "label": "Khe Sanh, Quảng Trị",
+   "loai": "diem",
+   "nguon": "Wikipedia Khe Sanh (16°37′B 106°44′Đ); dùng trong F67 tập thiên thạch Bolaven"
+  },
+  "Paksong": {
+   "lon": 106.2378,
+   "lat": 15.1797,
+   "nuoc": "Lào",
+   "iso": "418",
+   "label": "Paksong, Lào",
+   "loai": "diem",
+   "nguon": "Wikipedia Paksong 15°10′47″B 106°14′16″Đ (F65 tập thiên thạch Bolaven)"
+  },
+  "Huế": {
+   "lon": 107.5867,
+   "lat": 16.4639,
+   "nuoc": "Việt Nam",
+   "iso": "704",
+   "label": "Huế",
+   "loai": "diem",
+   "nguon": "Wikipedia Huế 16,4639; 107,5867 (F67 tập thiên thạch Bolaven)"
+  },
+  "Bose": {
+   "lon": 106.618,
+   "lat": 23.897,
+   "nuoc": "Trung Quốc",
+   "iso": "156",
+   "label": "Bose, Quảng Tây, Trung Quốc",
+   "loai": "diem",
+   "nguon": "Wikipedia Baise 23°54′B 106°37′Đ"
+  },
+  "An Khê": {
+   "lon": 108.65,
+   "lat": 13.95,
+   "nuoc": "Việt Nam",
+   "iso": "704",
+   "label": "An Khê, Gia Lai",
+   "loai": "diem",
+   "nguon": "Wikipedia An Khê 13°57′B 108°39′Đ"
+  },
+  "Đà Lạt": {
+   "lon": 108.4583,
+   "lat": 11.9404,
+   "nuoc": "Việt Nam",
+   "iso": "704",
+   "label": "Đà Lạt",
+   "loai": "diem",
+   "nguon": "Wikipedia Đà Lạt 11°56′B 108°27′Đ"
+  },
+  "Vinh": {
+   "lon": 105.6813,
+   "lat": 18.6796,
+   "nuoc": "Việt Nam",
+   "iso": "704",
+   "label": "Vinh",
+   "loai": "diem",
+   "nguon": "Wikipedia Vinh 18°40′B 105°41′Đ"
+  },
+  "Biển Hồ": {
+   "lon": 104.08,
+   "lat": 12.87,
+   "nuoc": "Campuchia",
+   "iso": "116",
+   "label": "Biển Hồ, Campuchia",
+   "loai": "diem",
+   "nguon": "Wikipedia Tonlé Sap 12°53′B 104°04′Đ"
+  },
+  "Belitung": {
+   "lon": 107.92,
+   "lat": -2.85,
+   "nuoc": "Indonesia",
+   "iso": "360",
+   "label": "Belitung, Indonesia",
+   "loai": "diem",
+   "nguon": "Wikipedia Belitung 2°52′S 107°55′Đ"
+  },
+  "Frontier Mountain": {
+   "lon": 160.33,
+   "lat": -72.98,
+   "nuoc": "Nam Cực",
+   "iso": "010",
+   "label": "Nam Cực",
+   "loai": "diem",
+   "nguon": "Wikipedia Frontier Mountain 72°59′N 160°20′Đ (vi tektite, Folco 2008)"
+  },
+  "Làng Tráng": {
+   "lon": 105.24,
+   "lat": 20.34,
+   "nuoc": "Việt Nam",
+   "iso": "704",
+   "label": "Hang Làng Tráng, Thanh Hóa",
+   "loai": "diem",
+   "nguon": "Bá Thước (Wikipedia 20°20′B 105°14′Đ), hang ở thị trấn Cành Nàng theo Trung tâm Nhiệt đới Việt - Nga 2023; Wikipedia (tọa độ trang địa danh), thêm 2026-11-14 cho tập king-kong-viet-nam"
+  },
+  "Sùng Tả": {
+   "lon": 107.36,
+   "lat": 22.38,
+   "nuoc": "Trung Quốc",
+   "iso": "156",
+   "label": "Sùng Tả, Quảng Tây",
+   "loai": "diem",
+   "nguon": "Chongzuo (Wikipedia); Wikipedia (tọa độ trang địa danh), thêm 2026-11-14 cho tập king-kong-viet-nam"
+  },
+  "Liễu Thành": {
+   "lon": 109.24,
+   "lat": 24.65,
+   "nuoc": "Trung Quốc",
+   "iso": "156",
+   "label": "Liễu Thành, Quảng Tây",
+   "loai": "diem",
+   "nguon": "Liucheng County (Wikipedia); Wikipedia (tọa độ trang địa danh), thêm 2026-11-14 cho tập king-kong-viet-nam"
+  },
+  "Hồng Kông": {
+   "lon": 114.16,
+   "lat": 22.28,
+   "nuoc": "Trung Quốc",
+   "iso": "156",
+   "label": "Hồng Kông",
+   "loai": "diem",
+   "nguon": "Hong Kong (Wikipedia); Wikipedia (tọa độ trang địa danh), thêm 2026-11-14 cho tập king-kong-viet-nam"
+  },
+  "Hòa Bình": {
+   "lon": 105.34,
+   "lat": 20.82,
+   "nuoc": "Việt Nam",
+   "iso": "704",
+   "label": "Hòa Bình cũ, nay thuộc Phú Thọ",
+   "loai": "diem",
+   "nguon": "Hòa Bình (thành phố) (Wikipedia); Wikipedia (tọa độ trang địa danh), thêm 2026-11-14 cho tập king-kong-viet-nam"
+  },
+  "Taung": {
+   "lon": 24.77,
+   "lat": -27.55,
+   "nuoc": "Nam Phi",
+   "iso": "710",
+   "label": "Taung, Nam Phi",
+   "loai": "diem",
+   "nguon": "Wikipedia Taung: 27°33′S 24°46′E"
+  },
+  "Johannesburg": {
+   "lon": 28.05,
+   "lat": -26.2,
+   "nuoc": "Nam Phi",
+   "iso": "710",
+   "label": "Johannesburg",
+   "loai": "diem",
+   "nguon": "Wikipedia Johannesburg: 26°12′S 28°03′E"
+  },
+  "Sterkfontein": {
+   "lon": 27.73,
+   "lat": -25.97,
+   "nuoc": "Nam Phi",
+   "iso": "710",
+   "label": "Hang Sterkfontein",
+   "loai": "diem",
+   "nguon": "Wikipedia Sterkfontein: 25°58′S 27°44′E"
+  },
+  "Makapansgat": {
+   "lon": 29.2,
+   "lat": -24.16,
+   "nuoc": "Nam Phi",
+   "iso": "710",
+   "label": "Hang Makapansgat",
+   "loai": "diem",
+   "nguon": "Wikipedia Makapansgat: 24°09′S 29°12′E"
+  },
+  "Rừng Taï": {
+   "lon": -7.12,
+   "lat": 5.75,
+   "nuoc": "Bờ Biển Ngà",
+   "iso": "384",
+   "label": "Rừng Taï, Bờ Biển Ngà",
+   "loai": "diem",
+   "nguon": "Wikipedia Taï National Park: 5°45′N 7°07′W"
+  },
+  "Kibale": {
+   "lon": 30.4,
+   "lat": 0.5,
+   "nuoc": "Uganda",
+   "iso": "800",
+   "label": "Rừng Kibale, Uganda",
+   "loai": "diem",
+   "nguon": "Wikipedia Kibale National Park: 0°30′N 30°24′E"
+  },
+  "Duối U'Ơi": {
+   "lon": 105.34,
+   "lat": 20.82,
+   "nuoc": "Việt Nam",
+   "iso": "704",
+   "label": "Hang Duối U'Ơi, Phú Thọ",
+   "loai": "diem",
+   "nguon": "gần đúng theo tọa độ Hòa Bình (Wikipedia); hang thuộc tỉnh Hòa Bình cũ theo Bacon et al. 2008, thêm 2026-11-15 tập dai-bang-taung"
+  },
+  "Punung": {
+   "lon": 110.98,
+   "lat": -8.13,
+   "nuoc": "Indonesia",
+   "iso": "360",
+   "label": "Punung, đảo Java",
+   "loai": "diem",
+   "nguon": "Wikipedia Punung (Pacitan): 8°08′S 110°59′E"
+  },
+  "Gua Cha": {
+   "lon": 101.77,
+   "lat": 5.01,
+   "nuoc": "Malaysia",
+   "iso": "458",
+   "label": "Gua Cha, Malaysia",
+   "loai": "diem",
+   "nguon": "5°00'45\"N 101°46'10\"E, bài UKM (spaj.ukm.my/ajehh, bài 61)"
+  },
+  "Pha Faen": {
+   "lon": 103.6,
+   "lat": 18.7,
+   "nuoc": "Lào",
+   "iso": "418",
+   "label": "Pha Faen, Lào",
+   "loai": "diem",
+   "nguon": "McColl et al. 2018 Science: bắc tỉnh Bolikhamsai, Lào; tọa độ cấp tỉnh, gần đúng"
+  },
+  "Alor": {
+   "lon": 124.75,
+   "lat": -8.25,
+   "nuoc": "Indonesia",
+   "iso": "360",
+   "label": "Đảo Alor, Indonesia",
+   "loai": "diem",
+   "nguon": "Wikipedia Alor Island 8°15′S 124°45′E"
   }
  }
 }

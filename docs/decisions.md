@@ -1,6 +1,9 @@
 # Quyết định của Sếp (mới nhất ở trên). Mọi AI phải tuân theo. Muốn đổi thì hỏi Sếp.
 Dòng gạch ngang là quyết định đã bị thay, giữ lại để biết lịch sử, không làm theo.
 
+## 2026-11-15
+- Tiền Sử Đất Việt: Sếp chốt tập 10 là đề Tràng An (TBH1), làm lại từ bản thử `2026-11-03_trang-an-v3`, tiêu đề "Tảng Đá Đè Nát Sọ Có Phải Hung Thủ? Vụ Án 12.000 Năm Ở Tràng An" (đổi từ dạng khẳng định "Không Phải Hung Thủ" vì bài báo không loại tảng đá khỏi nguyên nhân chết). Thư mục `2026-11-15_tang-da-trang-an`. Sếp chấp nhận dòng fact 72 bị qc_facts báo nhầm. Tiêu đề không có chữ "Việt Nam" (ngoại lệ Sếp chọn), câu đầu kịch bản vẫn có.
+
 ## 2026-11-13 (Sếp duyệt đề xuất bản 2.0, `docs/de-xuat-v2.md`)
 - Chỉ nâng cấp hệ thống, không sửa lại video đã làm; luật mới áp từ lần chạy sau.
 - Fact: mã F cố định theo số đầu dòng; `qc_facts` chỉ kiểm lại dòng đã sửa, gửi lô 30 dòng; nguồn ghi câu trích nguyên văn, không lấy số qua Wikipedia, khoảng cách neo vào tọa độ địa danh có tên. Vẫn tối đa 3 lần.

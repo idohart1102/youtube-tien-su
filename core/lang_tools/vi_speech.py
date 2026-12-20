@@ -3,7 +3,7 @@ display: "Chicxulub (chích-xu-lúp), 10 ki-lô-mét" → "Chicxulub, 10 km".   
 import re
 from plain import words  # noqa: F401
 
-LATIN = r"[A-Za-z]+(?: [A-Za-z]+)? \(([^()]*-[^()]*)\)"
+LATIN = r"(?<!\w)[A-Za-z]+(?: [A-Za-z]+)? \(([^()]*-[^()]*)\)"
 UNITS = [(r"ki-lô-mét vuông", "km²"), (r"ki-lô-mét", "km"), (r"ki-lô-gam", "kg"), (r"phần trăm", "%"), (r"độ C", "°C"), (r"mét", "m")]
 SPOKEN_UNITS = [("km²", "ki-lô-mét vuông"), ("km/h", "ki-lô-mét một giờ"), ("km/s", "ki-lô-mét một giây"), ("km", "ki-lô-mét"), ("kg", "ki-lô-gam"), ("cm", "xen-ti-mét"), ("mm", "mi-li-mét"), ("m", "mét"), ("%", "phần trăm"), ("°C", "độ C")]
 DIGIT = "không một hai ba bốn năm sáu bảy tám chín".split()
